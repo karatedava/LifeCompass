@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <title>LifeCompass — Tribunal of Souls</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css?cb=8">
+</head>
+<body class="intro-page">
+    <canvas id="aura"></canvas>
+    <div id="mood-overlay"></div>
+    <div class="cathedral-frame">
+        <div class="arch arch-left"></div>
+        <div class="arch arch-right"></div>
+        <div class="rosette rosette-top">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.35"/>
+                <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.25"/>
+                <circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                <circle cx="100" cy="100" r="40" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.15"/>
+                <g opacity="0.25">
+                    <line x1="100" y1="4" x2="100" y2="196"/>
+                    <line x1="4" y1="100" x2="196" y2="100"/>
+                    <line x1="32" y1="32" x2="168" y2="168"/>
+                    <line x1="168" y1="32" x2="32" y2="168"/>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <main class="intro-main">
+        <section class="hero">
+            <div class="seal">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                    <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="60" cy="60" r="48" fill="none" stroke="currentColor" stroke-width="0.8"/>
+                    <path d="M60 20 L60 100 M20 60 L100 60" stroke="currentColor" stroke-width="0.8"/>
+                    <circle cx="60" cy="60" r="8" fill="currentColor"/>
+                </svg>
+            </div>
+            <p class="rite">A tribunal awaits</p>
+            <h1 class="intro-title">LifeCompass</h1>
+            <p class="intro-subtitle">Find what awaits you. Steer your course. Or learn if it is already too late.</p>
+            <div class="scroll-mark" aria-hidden="true">❧</div>
+        </section>
+
+        <section class="idea" id="idea">
+            <div class="idea-icon">
+                <svg viewBox="0 0 80 80" aria-hidden="true">
+                    <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                    <circle cx="40" cy="40" r="24" fill="none" stroke="currentColor" stroke-width="1"/>
+                    <circle cx="40" cy="40" r="12" fill="none" stroke="currentColor" stroke-width="1"/>
+                    <path d="M40 4 L40 76 M4 40 L76 40" stroke="currentColor" stroke-width="0.8"/>
+                </svg>
+            </div>
+            <h2>The Idea</h2>
+            <p>There are many souls here on the net who share or shared your story. Here, you can discover what awaits you in the future — and how you might still steer the course of your life. Or whether the hour has already passed you by.</p>
+            <p>Write your reflection. We will find three lives that echo it, distill them into one persona, and let you hear the verdict that persona would pronounce upon itself.</p>
+        </section>
+
+        <section class="judges" id="judges">
+            <div class="section-crest" aria-hidden="true">✠</div>
+            <h2>Meet Our Judges</h2>
+            <p class="judges-lead">Choose one to preside over your report. Each will speak a hard truth and then a dark parable in their own voice.</p>
+
+            <div class="judges-grid" id="judges-grid">
+                <div class="judge-card placeholder">
+                    <p>Loading tribunal…</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="summons" id="summons">
+            <div class="altar">
+                <p class="altar-verse">The confession is the first judgment.</p>
+                <a href="/reflect" class="reveal-cta">Reveal my destiny</a>
+                <p class="altar-hint">You will be taken to the chamber of reflection.</p>
+            </div>
+        </section>
+
+        <footer class="intro-footer">
+            <p>LifeCompass · A mirror, not a map · No prophecies, only patterns</p>
+        </footer>
+    </main>
+
+    <script src="/static/js/intro.js?cb=1"></script>
+</body>
+</html>

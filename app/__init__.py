@@ -1,0 +1,1 @@
+# LifeCompass app package

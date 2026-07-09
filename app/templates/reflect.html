@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>LifeCompass — Chamber of Reflection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap&nocache=1" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css?cb=8">
+</head>
+<body class="reflect-page">
+    <canvas id="aura"></canvas>
+    <div id="mood-overlay"></div>
+    <div id="manifest-field"></div>
+    <div id="ghost-field" class="ghost-field"></div>
+
+    <div id="example-bubbles-container"></div>
+
+    <a class="home-link" href="/" aria-label="Return to the tribunal">†</a>
+
+    <div class="container" id="card">
+        <div class="brand">
+            <div class="brand-icon"><div class="heart" id="heart"></div></div>
+            <h1>Chamber of Reflection</h1>
+            <div class="emotion" id="emotion"><span class="orb"></span><span id="emotion-word">listening</span></div>
+        </div>
+        <p class="subtitle">
+            Write a short confession of your mindset — raw, philosophical, honest — and we shall find
+            three real lives that echo it, distill them into one soul, and answer
+            <em>Why am I alive?</em> and <em>For what would I give my life?</em>
+        </p>
+
+        <label for="reflection">Your reflection</label>
+        <textarea id="reflection" placeholder="Write your story..."></textarea>
+        <div class="meta">
+            <span id="word-count">0 / 1000 words</span>
+            <span>Limit: 1000 words</span>
+        </div>
+
+        <label for="judge" class="judge-label">Judge (optional)</label>
+        <select id="judge">
+            <option value="" selected>None</option>
+        </select>
+
+        <button id="submit-btn" class="cta" type="button">Find your destiny</button>
+
+        <div class="phases" id="phases">
+            <div class="phase" data-phase="orient"><div class="bar"></div><span class="lbl">Orient</span></div>
+            <div class="phase" data-phase="search"><div class="bar"></div><span class="lbl">Search</span></div>
+            <div class="phase" data-phase="distill"><div class="bar"></div><span class="lbl">Distill</span></div>
+            <div class="phase" data-phase="write"><div class="bar"></div><span class="lbl">Write</span></div>
+        </div>
+
+        <div id="status" class="status"></div>
+        <ul id="progress-log" class="progress-log"></ul>
+
+        <div id="reveal" class="reveal">
+            <div class="faces" id="reveal-faces"></div>
+            <h3>Your destiny has taken shape</h3>
+            <a class="report-link" id="reveal-link" href="#" target="_blank">Open your destiny report →</a>
+        </div>
+    </div>
+
+    <script src="/static/js/examples.js?cb=7"></script>
+    <script src="/static/js/app.js?cb=7"></script>
+</body>
+</html>

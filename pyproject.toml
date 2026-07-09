@@ -1,0 +1,15 @@
+[project]
+name = "lifecompass"
+version = "0.1.0"
+description = "Web app that mirrors a personal reflection against real lives and distills a composite persona into an HTML report."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=3.0",
+    "flask-cors>=4.0",
+    "requests>=2.31",
+    "websocket-client>=1.7",
+]
+
+[project.scripts]
+lifecompass = "app.backend:main"
